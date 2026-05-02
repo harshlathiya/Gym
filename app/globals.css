@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-black: #0A0A0A;
+  --color-charcoal: #171717;
+  --color-accent: #CCFF00;
+  --color-accent-hover: #b3e600;
+  --color-white: #FFFFFF;
+  --color-gray-light: #A3A3A3;
+  --color-gray-dark: #262626;
+
+  --color-background: var(--color-black);
+  --color-foreground: var(--color-white);
+}
+
+:root {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  color-scheme: dark;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-black);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
